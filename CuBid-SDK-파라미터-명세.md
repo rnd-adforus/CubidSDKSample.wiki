@@ -35,7 +35,8 @@ userId | 유저 식별자. 고품질 광고 매칭 및 서버 콜백용 | 개인
 
 <br>
 
-Java
+#### [Android]
+Java 
 ```java
 // SharedPreferences를 사용하여 생성 및 유지
 public String getUserId(Context context) {
@@ -51,7 +52,7 @@ public String getUserId(Context context) {
 
 <br>
 
-Kotlin
+Kotlin 
 ```kotlin
 // SharedPreferences를 사용하여 생성 및 유지
 fun getUserId(context: Context): String {
@@ -62,9 +63,12 @@ fun getUserId(context: Context): String {
 }
 ```
 
+- [CuBid SDK For Android 연동 가이드 돌아가기](https://github.com/rnd-adforus/CubidSDKSample/blob/master/README.md)
+
 <br>
 
-Swift
+#### [iOS]
+Swift 
 ```swift
 // UserDefaults를 사용하여 생성 및 유지
 func getUserId() -> String {
@@ -77,5 +81,5 @@ func getUserId() -> String {
     }
 }
 ```
-
+- [CuBid SDK For iOS 연동 가이드 돌아가기](https://github.com/rnd-adforus/CubidSDKSample_iOS/blob/main/README.md)
 </details>
